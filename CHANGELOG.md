@@ -6,6 +6,14 @@ the data file and regenerate, so the game and the repo always say the same thing
 Versions are semver. A release bumps the minor, a hotfix bumps the patch, and the major stays
 at 0 until the game is feature complete. See `docs/RELEASING.md`.
 
+## 0.3.1 · Ideogram gets its new logo
+
+Hotfix · 2026-12-27
+
+### Changed
+
+- Ideogram wears its new symbol everywhere the model shows up. The old one had the horizontal lines on the left
+
 ## 0.3.0 · Levels that mean it
 
 Release · 2026-09-15
