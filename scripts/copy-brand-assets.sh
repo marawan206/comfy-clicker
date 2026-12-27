@@ -17,7 +17,9 @@ sed 's/fill="#8A8A8A"/fill="currentColor"/g' "$SRC/packages/design-system/src/ic
 cp "$SRC/public/fonts/inter-latin-normal.woff2" "$ROOT/public/fonts/inter-latin-normal.woff2"
 cp "$SRC/public/fonts/inter-latin-italic.woff2" "$ROOT/public/fonts/inter-latin-italic.woff2"
 
-for v in stability-ai bfl wan ltxv tencent ai-model kling veo sora luma minimax runway pixverse vidu ideogram recraft openai gemini grok elevenlabs meshy tripo bytedance moonvalley-marey topaz magnific; do
+# ideogram is left out on purpose: it comes from https://ideogram.ai/branding/ (symbol, white) and the
+# frontend checkout still has the mark from before their rebrand.
+for v in stability-ai bfl wan ltxv tencent ai-model kling veo sora luma minimax runway pixverse vidu recraft openai gemini grok elevenlabs meshy tripo bytedance moonvalley-marey topaz magnific; do
   f="$SRC/packages/design-system/src/icons/$v.svg"
   [ -f "$f" ] && cp "$f" "$BRAND/vendors/$v.svg" || echo "missing vendor icon: $v"
 done

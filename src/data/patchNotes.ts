@@ -49,6 +49,15 @@ export const CHANGE_ORDER: readonly ChangeKind[] = ['added', 'changed', 'balance
 
 export const PATCH_NOTES: readonly PatchNote[] = [
   {
+    version: '0.3.1',
+    date: '2026-12-27',
+    kind: 'hotfix',
+    title: 'Ideogram gets its new logo',
+    changes: [
+      { kind: 'changed', text: 'Ideogram wears its new symbol everywhere the model shows up. The old one had the horizontal lines on the left' },
+    ],
+  },
+  {
     version: '0.3.0',
     date: '2026-09-15',
     kind: 'release',
